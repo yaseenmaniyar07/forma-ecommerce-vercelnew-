@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Forma — considered everyday essentials for your home and life.">
+  <title>Forma — Everyday, elevated.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">FREE SHIPPING ON ORDERS OVER ₹2,999 · MADE FOR EVERYDAY LIVING</div>
+  <header class="site-header">
+    <a class="logo" href="#">forma<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#story">Our story</a><a href="#newsletter">Newsletter</a>
+    </nav>
+    <button class="bag-button" id="open-cart">Bag <span id="cart-count">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">THE EVERYDAY COLLECTION</p>
+        <h1>Make room for<br><em>better things.</em></h1>
+        <p>Thoughtful objects for slower mornings, lighter days and all the little moments in between.</p>
+        <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Warm, minimal living room"></div>
+      <span class="hero-caption">LIVE LIGHTLY · CHOOSE WELL</span>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="eyebrow">LESS, BUT BETTER</p>
+      <h2>Good things make<br><em>everyday moments.</em></h2>
+      <p>Useful, beautiful pieces chosen to earn their place in your home and your routine.</p>
+    </section>
+
+    <section class="shop section" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE FORMA EDIT</p><h2>Find your <em>everyday.</em></h2></div>
+        <p class="muted" id="result-count">6 considered pieces</p>
+      </div>
+      <div class="shop-tools">
+        <div class="filters" id="filters">
+          <button class="filter active" data-category="All">All</button>
+          <button class="filter" data-category="Home">Home</button>
+          <button class="filter" data-category="Accessories">Accessories</button>
+          <button class="filter" data-category="Lifestyle">Lifestyle</button>
+        </div>
+        <input id="search" class="search" type="search" placeholder="Search products..." aria-label="Search products">
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="story-band">
+      <div class="story-image" role="img" aria-label="Calm natural home interior"></div>
+      <div class="story-copy">
+        <p class="eyebrow">A MORE MINDFUL WAY</p>
+        <h2>Keep what<br><em>feels right.</em></h2>
+        <p>Fewer things, chosen well. We love honest materials, useful forms and details that make everyday life feel a little more considered.</p>
+        <a class="text-link" href="#shop">Discover the collection ↗</a>
+      </div>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+      <p class="eyebrow">A NOTE FROM FORMA</p>
+      <h2>Good things, <em>occasionally.</em></h2>
+      <p>New arrivals, thoughtful reads and a little inspiration for your everyday.</p>
+      <form id="newsletter-form">
+        <input type="email" placeholder="Your email address" aria-label="Your email address" required>
+        <button type="submit">Sign me up ↗</button>
+      </form>
+      <p class="form-message" id="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo" href="#">forma<span>.</span></a>
+    <p>Objects for the everyday.</p>
+    <div><a href="#shop">Shop</a><a href="#story">Our story</a><a href="mailto:hello@example.com">Contact</a></div>
+    <small>© 2026 Forma Studio. Demo storefront.</small>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="overlay" id="cart-overlay" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="drawer-heading">
+        <div><p class="eyebrow">YOUR SELECTION</p><h2 id="cart-title">Your bag <span id="drawer-count">(0)</span></h2></div>
+        <button class="close-button" id="close-cart" aria-label="Close bag">×</button>
+      </div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-footer" id="cart-footer"></div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
